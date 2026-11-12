@@ -31,3 +31,13 @@ The tests can be configured via the TestNG XML suite files in `src/test/resource
 ## Reporting
 
 Test reports are generated automatically after running the tests.
+
+## Troubleshooting
+
+- `mvn: command not found` — install Maven 3.x and make sure `mvn` is on
+  your PATH, then re-run `mvn clean test`.
+- `UnsupportedClassVersionError` — the project needs Java 8 or higher;
+  check with `java -version` and point `JAVA_HOME` at a compatible JDK.
+- Tests fail with connection errors — confirm the target API is reachable
+  from your network before re-running the suite.
+- Detailed failure output lives in `target/surefire-reports/` after a run.
